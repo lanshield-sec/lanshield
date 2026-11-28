@@ -1,0 +1,5 @@
+machine_id=PC26928B61
+name=DESKTOP-ZOJVHRG
+cpu=Intel(R) Core(TM) i7-12700K CPU @ 4.20GHz
+mem=2.0GB
+os=Windows 10 Pro
