@@ -1,5 +1,0 @@
-machine_id=PC90807FBA
-name=DESKTOP-PFJWOAG
-cpu=Intel(R) Core(TM) i7-12700K CPU @ 4.20GHz
-mem=2.0GB
-os=Windows 10 Pro
