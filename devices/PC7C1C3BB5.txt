@@ -1,0 +1,5 @@
+machine_id=PC7C1C3BB5
+name=DESKTOP-QYVSSUQ
+cpu=Intel(R) Core(TM) i7-12700K CPU @ 4.20GHz
+mem=2.0GB
+os=Windows 10 Pro
