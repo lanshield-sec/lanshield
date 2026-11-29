@@ -1,5 +1,0 @@
-machine_id=PC322404B7
-name=DESKTOP-32PORQF
-cpu=Intel(R) Xeon(R) Platinum 8255C CPU @ 2.50GHz
-mem=16.0GB
-os=Windows 10 IoT Enterprise LTSC 2024
