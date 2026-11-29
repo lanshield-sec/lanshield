@@ -1,5 +1,0 @@
-machine_id=PC43A90D1F
-name=WS-AVOCADO
-cpu=Intel Xeon E312xx (Sandy Bridge)
-mem=16.0GB
-os=Windows 10 Pro
