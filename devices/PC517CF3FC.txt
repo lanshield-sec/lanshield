@@ -1,7 +1,7 @@
 machine_id=PC517CF3FC
-name=DESKTOP-NGA3A5A
+name=DESKTOP-6B91JIB
 cpu=Intel(R) Core(TM) i3-4170 CPU @ 3.70GHz
-mem=4.0GB
+mem=8.0GB
 os=Windows 10 Pro
-last=2026-12-06 13:34:13
+last=2026-12-06 19:01:38
 ver=1.8
