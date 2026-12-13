@@ -1,0 +1,5 @@
+machine_id=PCE4E5ADE4
+name=VMCLN
+cpu=AMD EPYC 7313 16-Core Processor                
+mem=2.9GB
+os=Windows 10 Pro
